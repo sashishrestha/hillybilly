@@ -117,7 +117,7 @@ function Hero() {
             <AnimateIcon animateOnHover asChild>
               <Button asChild variant="onDark" size="lg">
                 <Link to={pathFor('request', lang)}>
-                  {t({ de: 'Catering-Angebot anfragen', en: 'Get a catering quote' })}
+                  {t({ de: 'Catering-angebot anfragen', en: 'Get a catering quote' })}
                   <ArrowRightIcon size={20} aria-hidden />
                 </Link>
               </Button>

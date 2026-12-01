@@ -10,7 +10,7 @@ import corndogsTruck from '@/assets/img/corndogs-truck.webp';
 import momolayaLogo from '@/assets/img/momolaya-logo.webp';
 import curryLogo from '@/assets/img/curry-on-wheels-logo.webp';
 import momolayaTrailer from '@/assets/img/momolaya-trailer.webp';
-import momoBoat from '@/assets/img/momo-boat.webp';
+import momoBoat from '@/assets/img/momo.jpeg';
 import momolayaChef from '@/assets/img/momolaya-chef.webp';
 import momoTwoPlates from '@/assets/img/momo-two-plates.webp';
 import curryTeam from '@/assets/img/curry-on-wheels-team.jpeg';
@@ -32,6 +32,12 @@ import momoPlate from '@/assets/img/momo.jpeg';
 import momoBeef from '@/assets/img/rindfleish-momo.jpg';
 import momoVeg from '@/assets/img/vegan-momo.jpg';
 import curryTeamCart from '@/assets/img/curry-on-wheels-team-cart.jpeg';
+import momoMaterial from '@/assets/img/momo-material.jpeg';
+import momoDoughCircle from '@/assets/img/momo-wrapping-process.jpeg';
+import momoFilling from '@/assets/img/momo-wrapping-process-1.jpeg';
+import momoFolding from '@/assets/img/momo-wrapping.jpeg';
+import momoTeamWrapping from '@/assets/img/momo-wrap.jpeg';
+import momoSteamerStation from '@/assets/img/momo-wraps.jpeg';
 export type Media = { src: string; alt: L; w: number; h: number };
 
 /**
@@ -159,6 +165,30 @@ export const media = {
   curryTeamCart: {
     src: curryTeamCart, w: 1480, h: 666,
     alt: { de: 'Türkiser Curry-on-Wheels-Verkaufsanhänger mit Speisekarten-Postern und zwei Teammitgliedern', en: 'Turquoise Curry on Wheels trailer with menu posters and two team members' },
+  },
+  momoMaterial: {
+    src: momoMaterial, w: 1500, h: 2000,
+    alt: { de: 'Momolaya-Köchin mit Haarnetz zeigt eine große Schale frisch gehackter Gemüsefüllung', en: 'Momolaya cook in a hairnet showing a large tray of freshly chopped vegetable filling' },
+  },
+  momoDoughCircle: {
+    src: momoDoughCircle, w: 1480, h: 666,
+    alt: { de: 'Hand mit schwarzem Handschuh hält einen frisch ausgerollten Momo-Teigkreis über einem Blech mit weiteren Teigkreisen', en: 'Gloved hand holding a freshly rolled momo dough circle above a tray of more dough circles' },
+  },
+  momoFilling: {
+    src: momoFilling, w: 1480, h: 666,
+    alt: { de: 'Eine Portion Füllung liegt auf einem Teigkreis, daneben eine Schüssel mit Füllung', en: 'A portion of filling sits on a dough circle, with a bowl of filling beside it' },
+  },
+  momoFolding: {
+    src: momoFolding, w: 1480, h: 666,
+    alt: { de: 'Hände mit schwarzen Handschuhen falten einen Momo von Hand zu Falten', en: 'Gloved hands pleating a momo by hand' },
+  },
+  momoTeamWrapping: {
+    src: momoTeamWrapping, w: 1480, h: 666,
+    alt: { de: 'Zwei Teammitglieder füllen und falten Momos an einer Edelstahl-Arbeitsfläche', en: 'Two team members filling and folding momos at a stainless-steel counter' },
+  },
+  momoSteamerStation: {
+    src: momoSteamerStation, w: 666, h: 1480,
+    alt: { de: 'Teigkreise auf dem Blech, gefaltete Momos im Dämpfeinsatz und Füllung im Topf auf der Arbeitsfläche', en: 'Dough circles on a tray, folded momos in the steamer basket and filling in a pot on the counter' },
   },
 } satisfies Record<string, Media>;
 

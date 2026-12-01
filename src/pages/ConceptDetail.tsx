@@ -1,4 +1,4 @@
-﻿import { Link, useParams } from 'react-router-dom';
+import { Link, useParams } from 'react-router-dom';
 import { AnimateIcon } from '@animate-ui/react/icons';
 import { ArrowRightIcon, CameraIcon, PlugZapIcon } from '@/components/animate-ui/icons';
 import { Seo } from '@/components/layout/Seo';
@@ -175,6 +175,25 @@ export default function ConceptDetail() {
                 ))}
               </ol>
             </div>
+          </div>
+        </section>
+      )}
+      {c.making && (
+        <section aria-labelledby="making-heading" className="py-16 md:py-24">
+          <div className="container-x">
+            <h2 id="making-heading" className="text-display-2">{t(c.making.heading)}</h2>
+            <Scribble className="mt-3" />
+            <p className="mt-4 max-w-[62ch] text-lg">{t(c.making.intro)}</p>
+            <ol className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+              {c.making.steps.map((s) => (
+                <li key={s.image} className="overflow-hidden rounded-[var(--radius-card)] bg-navy-2 ring-1 ring-cream/10">
+                  <div className="aspect-[4/3] overflow-hidden">
+                    <Img k={s.image} className={s.focus === 'top' ? 'object-top' : undefined} />
+                  </div>
+                </li>
+              ))}
+            </ol>
+            {c.making.closing && <p className="mt-8 text-2xl font-bold">{t(c.making.closing)}</p>}
           </div>
         </section>
       )}      {c.story && (

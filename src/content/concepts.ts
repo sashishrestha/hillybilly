@@ -42,6 +42,8 @@ export type Concept = {
   menuFooter?: L;
   /** Optional step-by-step guide shown next to an infographic */
   process?: { image: MediaKey; heading: L; intro: L; steps: { title: L; items: { name: L; description?: L }[]; note?: L }[] };
+  /** Optional photo story of how the food is made: one photo per step */
+  making?: { heading: L; intro: L; steps: { image: MediaKey; focus?: 'top' }[]; closing?: L };
   story?: { heading: L; tagline: L; paragraphs: L[]; closing: L };
   dishes: Dish[];
   formats: L[];
@@ -151,6 +153,35 @@ export const concepts: Concept[] = [
         { de: 'Momolaya verbindet traditionelle Himalaya-Küche mit jungem, modernem Streetfood-Spirit.', en: 'Momolaya combines traditional Himalayan cuisine with a young, modern street food spirit.' },
       ],
       closing: { de: 'Momolaya – Made with Passion. Powered by Students', en: 'Momolaya – Made with Passion. Powered by Students' },
+    },
+    making: {
+      heading: { de: 'So entstehen unsere Momos', en: 'How our momos are made' },
+      intro: {
+        de: 'In Nepal werden Momos traditionell in der Gemeinschaft gefaltet: Alle sitzen zusammen, füllen, falten und plaudern. Genau so entstehen auch unsere Momos, frisch und von Hand.',
+        en: 'In Nepal, momos are traditionally folded together: everyone sits around the table, filling, folding and chatting. This is how our momos are made too, fresh and by hand.',
+      },
+      steps: [
+        {
+          image: 'momoMaterial',
+          focus: 'top',
+        },
+        {
+          image: 'momoDoughCircle',
+        },
+        {
+          image: 'momoFilling',
+        },
+        {
+          image: 'momoFolding',
+        },
+        {
+          image: 'momoTeamWrapping',
+        },
+        {
+          image: 'momoSteamerStation',
+        },
+      ],
+      closing: { de: 'Handgemacht, frisch gedämpft, mit Liebe serviert.', en: 'Handmade, freshly steamed, served with love.' },
     },
     image: 'momoBoat',
     logo: 'momolayaLogo',
